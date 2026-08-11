@@ -1,0 +1,3 @@
+[submodule "vendor/meet-media-api-samples"]
+	path = vendor/meet-media-api-samples
+	url = https://github.com/googleworkspace/meet-media-api-samples.git
